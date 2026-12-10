@@ -22,5 +22,4 @@ A simple AI chatbot developed using Python, Groq API, and pre-trained language m
 3. Run the notebook cells sequentially.
 4. Start interacting with the chatbot.
 
-## Author
-Aabitha
+
